@@ -212,7 +212,7 @@ Finally, `ORDER BY` sorts the results by revenue in descending order, followed b
 
 - **Database:** PostgreSQL
 - **Database Management Tool:** Beekeeper Studio
-- **ERD Design:** dbdiagram.io / DrawSQL
+- **ERD Design:** draw.io
 - **Query Language:** SQL
 
 ---
