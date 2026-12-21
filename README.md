@@ -221,10 +221,6 @@ Finally, `ORDER BY` sorts the results by revenue in descending order, followed b
 
 https://drive.google.com/drive/u/0/folders/1RC9IHFZ6lsP3nGbrr4-RFiiPhrzINcXI
 
-[Paste your Google Drive or YouTube video link here]
-
-Make sure the video link is publicly accessible or shared with the required permissions.
-
 ---
 
 ## Conclusion
