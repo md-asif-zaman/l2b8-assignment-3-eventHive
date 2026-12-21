@@ -142,7 +142,7 @@ Cancelled bookings are also considered bookings. Therefore, an event with only c
 
 **Requirement:**
 
-Find technology-related events scheduled on or after February 1, 2027, at 10:00 AM Bangladesh time, that still have available seats.
+Find technology-related events scheduled on or after 2027-02-01 09:00:00+06, at 10:00 AM Bangladesh time, that still have available seats.
 
 **Explanation:**
 
