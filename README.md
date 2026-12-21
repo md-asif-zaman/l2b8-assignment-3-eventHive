@@ -98,7 +98,7 @@ The ERD illustrates the relationships between the three database tables: users, 
 
 **ERD Link:**
 
-[EventHive Database ERD](https://drive.google.com/drive/u/0/folders/1RC9IHFZ6lsP3nGbrr4-RFiiPhrzINcXI)
+[EventHive Database ERD](https://drive.google.com/drive/u/0/folders/1PFN1XncK3sF01t0fRS2OW0Exud-2mNOu)
 
 ---
 
