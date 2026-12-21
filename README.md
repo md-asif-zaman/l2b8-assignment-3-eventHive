@@ -219,7 +219,7 @@ Finally, `ORDER BY` sorts the results by revenue in descending order, followed b
 
 ## Viva Video
 
-**Video Submission Link:**
+https://drive.google.com/drive/u/0/folders/1RC9IHFZ6lsP3nGbrr4-RFiiPhrzINcXI
 
 [Paste your Google Drive or YouTube video link here]
 
